@@ -1,0 +1,163 @@
+@import 'typography';
+@import 'colors';
+
+
+.main-picture-cont {
+      width: 100%;
+      height: 740px;
+      overflow: hidden;
+    }
+
+    .picture-container {
+      width: 100%;
+      height: 100%;
+      background-image: url(../image/run.jpg);
+      background-size: cover;
+     object-position: center;
+      background-repeat: no-repeat;
+         background-position: center -60px;
+    }
+
+    .head-navigation{
+      display: flex;
+      justify-content: space-between;
+      height: 69px;
+      align-items:  baseline;
+        a{
+            color: white;
+            text-decoration: none;
+            font-family: $righteous-text;
+            font-size: 25px;
+        }
+    }
+
+
+    .head-text{
+      width: 92px;
+      h4{
+        font-size: 25px;
+        color: white;
+        font-family: $righteous-text;
+        font-weight: normal;
+      }
+    }
+
+    .head-link{
+      display:flex;
+      flex-direction: column;
+      a{
+        margin-right: 20px;
+      }
+
+    }
+
+    .head-home{
+      margin-left: 20px;
+    }
+
+
+    .time-btn-cont{
+      width: 100%;
+       position: absolute;
+      bottom: 9%;
+      left: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .time-container{
+      width: 610px;
+      height: 68px;
+      border-radius: 5px;
+      background-color: #1D1D1D;
+    }
+
+
+    .location-container{
+     display: flex;
+     justify-content: space-around;
+    }
+
+    .green-bay-container{
+      margin: 0;
+         h2{
+          margin: 0;
+          padding-top: 11px;
+        color: white;
+        font-family: $roboto-mono-text;
+        font-weight: normal;
+        font-size: 14px;
+      }
+      p{
+        margin: 0;
+        padding-top:10px ;
+        font-family: $roboto-mono-text;
+        color: white;
+        font-size: 14px;
+       
+    }
+  }
+
+
+.time-btn{
+  width: 112px;
+  height: 36px;
+  background-color: $btn-color;
+  margin-right: 35px;
+  border-radius: 15px;
+  text-align: center;
+  align-content: center;
+  a{
+    font-family: $roboto-mono-text;
+    text-decoration: none;
+    color: black;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+  @media (max-width: 800px){
+    .location-container{
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .time-container{
+      width: 256px;
+      height: 200px;
+    }
+
+     .time-btn-cont{
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 40px;
+     }
+  }
+
+
+
+   @media (max-width: 480px){
+.head-navigation{
+  a{
+    font-size: 20px;
+  }
+}
+
+.head-text{
+  h4{
+    font-size: 20px;
+  }
+}
+
+.green-bay-container{
+  margin-left: 8px;
+}
+   }
